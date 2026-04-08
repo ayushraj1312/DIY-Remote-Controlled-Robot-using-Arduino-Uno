@@ -29,9 +29,9 @@ M3.setSpeed(Speed);
 M4.setSpeed(Speed); 
 } 
 void loop() { 
-//Obstacle(); 
-//Bluetoothcontrol(); 
-//voicecontrol(); 
+Obstacle(); 
+Bluetoothcontrol(); 
+voicecontrol(); 
 } 
 void Bluetoothcontrol() { 
 if (Serial.available() > 0) { 
@@ -110,7 +110,7 @@ Stop();
 } 
 } 
 } 
-// Ultrasonic sensor distance reading function 
+
 int ultrasonic() { 
 digitalWrite(Trig, LOW); 
 delayMicroseconds(4); 
@@ -118,7 +118,7 @@ digitalWrite(Trig, HIGH);
 delayMicroseconds(10); 
 digitalWrite(Trig, LOW); 
 long t = pulseIn(Echo, HIGH); 
-long cm = t / 29 / 2; //time convert distance 
+long cm = t / 29 / 2;
 return cm; 
 } 
 void forward() { 
